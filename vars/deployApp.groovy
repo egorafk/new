@@ -25,3 +25,5 @@ def call() {
                 sudo -n systemctl restart advance.service
                 sudo -n systemctl is-active --quiet advance.service
              '''
+       }
+}
